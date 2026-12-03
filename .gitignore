@@ -1,0 +1,18 @@
+dist/
+
+# standard (projects restructure)
+node_modules/
+build/
+.env
+.env.*
+.dev.vars
+.wrangler/
+.shopify/
+.react-router/
+*.pem
+*.key
+secrets/
+.forge/
+*.log
+__pycache__/
+*.pyc
